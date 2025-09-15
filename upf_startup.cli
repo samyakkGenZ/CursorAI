@@ -1,0 +1,20 @@
+# VPP UPF Startup CLI Commands
+# This file contains CLI commands executed at VPP startup
+
+# Enable UPF plugin
+upf enable
+
+# Configure PFCP endpoint
+upf pfcp endpoint add 192.168.1.100 8805
+
+# Configure interfaces (adjust based on your setup)
+# set interface state GigabitEthernet0/0/0 up
+# set interface state GigabitEthernet0/0/1 up
+
+# Set interface IP addresses (adjust based on your setup)
+# set interface ip address GigabitEthernet0/0/0 192.168.1.1/24
+# set interface ip address GigabitEthernet0/0/1 10.0.0.1/24
+
+# Show configuration
+show upf
+show upf pfcp endpoint
