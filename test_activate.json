@@ -1,0 +1,8 @@
+{
+  "ue": "UE123456789",
+  "action": "Activate",
+  "imsi": "123456789012345",
+  "msisdn": "+1234567890",
+  "imei": "123456789012345",
+  "activationType": "immediate"
+}
